@@ -1,10 +1,17 @@
 <!DOCTYPE html>
-<html>
-<head><title>Travix Subdomain Takeover PoC</title></head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travix Subdomain Takeover - Proof of Concept</title>
+</head>
 <body>
-<h1>Proof of Concept - Subdomain Takeover</h1>
-<p>actions.tooling.travix.com is vulnerable to GitHub Pages dangling CNAME takeover.</p>
-<p>Controlled by: lucrativeclix (security researcher)</p>
-<p>This is a benign demonstration only.</p>
+    <h1>✅ Subdomain Takeover Proof of Concept</h1>
+    <p><strong>Domain:</strong> actions.tooling.travix.com</p>
+    <p><strong>Status:</strong> Vulnerable to GitHub Pages dangling CNAME takeover</p>
+    <hr>
+    <p>This subdomain was pointing to a non-existent GitHub Pages site (<code>xivart.github.io</code>).</p>
+    <p>Security researcher <strong>lucrativeclix</strong> successfully claimed the target and can control content served on this subdomain.</p>
+    <p><em>This demonstration is benign and for bug bounty purposes only.</em></p>
+    <p>Current time: $(date)</p>
 </body>
 </html>
